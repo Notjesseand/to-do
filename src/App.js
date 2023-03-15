@@ -29,7 +29,7 @@ function App() {
         setFilteredTodos(todos.filter((todo) => todo.completed === false));
         break;
       default: setFilteredTodos(todos);
-        break;                                                                                                 
+        break;
     }
   };
 
